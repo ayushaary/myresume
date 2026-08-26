@@ -6,3 +6,5 @@
 
 ## Portfolio Figma Link
 ## Link: https://www.figma.com/design/9eVjpSKxQOwxYzbpyIhOxi/Portfolio?node-id=0-1&t=3LCaX1AkWD76ur3E-1
+
+## Instagram Link: https://www.instagram.com/aaryclicks/
